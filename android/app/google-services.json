@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "886195087967",
+    "project_id": "expiryiq",
+    "storage_bucket": "expiryiq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:886195087967:android:711b5cecd44e71aef109ea",
+        "android_client_info": {
+          "package_name": "com.example.expiry_iq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFCIVlBBIbXwNLyB_fmZeTY1eft8lDbgA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
